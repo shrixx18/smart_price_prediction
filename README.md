@@ -104,3 +104,6 @@ Participants are **STRICTLY NOT ALLOWED** to obtain prices from the internet, ex
 - Explore feature engineering techniques for text and image data
 - Consider ensemble methods combining different model types
 - Pay attention to outliers and data preprocessing
+
+--> Our Solution Strategy:
+Our strategy centered on intelligent feature engineering. The goal was to create a single, information-dense feature vector for each product to feed into a LightGBM Regressor. The main technical choice was to use PCA as a final refinement step. By reducing the dimensionality of our initial embeddings, we aimed to reduce noise, speed up training, and improve the model's ability to generalize to the test set.
